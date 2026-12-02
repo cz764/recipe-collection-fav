@@ -678,4 +678,59 @@ export const exampleRecipes: Recipe[] = [
       ],
     },
   },
+  {
+    id: '11',
+    name: 'Whole Foods Cornbread',
+    slug: 'whole-foods-cornbread',
+    description:
+      "Golden delicious and moist cornbread inspired from whole foods's.",
+    tags: ['vegetarian', 'bread'],
+    source: 'https://www.wholefoodsmarket.com/recipes/buttermilk-cornbread',
+    language: 'en',
+    totalTime: 35,
+    yieldServings: 8,
+    equipments: ['oven', '8 inch baking pan'],
+    cuisine: 'american',
+    creditTo: 'Whole Foods',
+    meal: 'snack',
+    type: ['appetizer', 'side dish', 'bakery'],
+    ingredients: [
+      { name: 'unsalted butter', amount: 4, unit: 'tbsp' },
+      { name: 'pastry flour', amount: '1/2', unit: 'cup' },
+      { name: 'whole wheat flour', amount: '1/2', unit: 'cup' },
+      { name: 'baking soda', amount: '1/2', unit: 'tsp' },
+      { name: 'baking powder', amount: '1 1/2', unit: 'tsp' },
+      { name: 'salt', amount: 1, unit: 'tsp' },
+      { name: 'yellow cornmeal', amount: '3/4', unit: 'cup' },
+      { name: 'buttermilk', amount: 1, unit: 'cup' },
+      { name: 'eggs', amount: 2 },
+      { name: 'honey', amount: 1, unit: 'tbsp' },
+    ],
+    pictureUrl: '/exampleRecipes/whole-foods-cornbread.webp',
+    steps: {
+      prep: [
+        'Use extra butter to butter the baking pan, so that it can be non stick.',
+        'Melt the 4 tablespoon butter in a sauce pan.',
+        'Preheat the oven to 350F.',
+      ],
+      steps: [
+        {
+          detail:
+            'Sift together flour, baking soda, baking powder, salt and cornmeal in a bowl. Set aside.',
+        },
+        {
+          detail: 'In a small bowl, whisk buttermilk with eggs and honey.',
+        },
+        {
+          detail: 'Whisk in melted butter.',
+        },
+        {
+          detail: 'Mix wet ingredients with the dry until just combined.',
+        },
+        {
+          detail: 'Pour batter into the pan. Bake 30min until golden. Enjoy!',
+        },
+      ],
+    },
+  },
 ];
