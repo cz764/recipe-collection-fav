@@ -59,6 +59,16 @@ This uploads only the selected recipe's image and inserts or updates that recipe
 
 To reseed all local recipes and images, run `npm run seed:supabase` without `--slug`.
 
+### Add a cuisine
+
+Add the value to `CUISINES` in [`src/constants/recipe.ts`](src/constants/recipe.ts) and create a new SQL migration under `supabase/migrations/`. Keep previously applied migrations unchanged. For example, the Thai migration contains:
+
+```sql
+alter type public.cuisine_type add value if not exists 'thai';
+```
+
+Apply the new migration to the linked Supabase project with `supabase db push` before seeding a recipe that uses the value. If managing the database through the dashboard, run the new migration's SQL in the SQL Editor instead. Wait for the migration to finish before running the seed script; a newly added enum value cannot be used until its transaction commits.
+
 ## Deployment
 
 This website is deployed to: TBD.

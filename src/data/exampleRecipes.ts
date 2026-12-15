@@ -733,4 +733,68 @@ export const exampleRecipes: Recipe[] = [
       ],
     },
   },
+  {
+    id: '12',
+    name: 'Thai crab stir-fry(Poo pad pong karee)',
+    slug: 'thai-crab-stir-fry',
+    description:
+      'A rich, savory Thai stir-fry that combines delicate texture of egg and crab, with yellow curry rich flavor.',
+    tags: ['vegetarian', 'high-protein', 'one-pot'],
+    source: 'https://hungryinthailand.com/thai-crab-curry-recipe/',
+    language: 'en',
+    totalTime: 30,
+    yieldServings: 4,
+    equipments: ['wok'],
+    cuisine: 'thai',
+    creditTo: 'Praew',
+    meal: 'dinner',
+    type: ['entree'],
+    ingredients: [
+      {
+        name: 'crab',
+        amount: 'good amount, can use canned or shell-on or soft-shell',
+      },
+      { name: 'eggs', amount: 2 },
+      { name: 'Thai chilli sauce(nam prik pao)', amount: 'good amount' },
+      { name: 'garlic', amount: 2, unit: 'clove' },
+      { name: 'chinese celery or other greens', amount: 'good amount' },
+      { name: 'onion', amount: '1/2' },
+      { name: 'Thai yellow curry powder or paste', amount: 'good amount' },
+      { name: 'soy sauce', amount: 'good amount' },
+      { name: 'sugar', amount: 'small amount' },
+      { name: '(optional) coconut milk', amount: 100, unit: 'ml' },
+    ],
+    pictureUrl: '/exampleRecipes/yellow-curry-crab.webp',
+    steps: {
+      prep: [
+        'Mince garlic, chop celery to 1 - 2 inch stem',
+        'Make sauce, in a mixing bowl, whisk eggs, coconut milk(optional), sugar, Thai chili paste, soy sauce',
+      ],
+      steps: [
+        {
+          detail:
+            'Place the wok over medium to high heat, when it is hot, pour in oil, swirl the wok so oil can coat the cooking surface.',
+        },
+        {
+          detail:
+            'Pour in a little more oil, add garlic and Thai yellow curry paste, turn heat to low. Stir fry about 10s until fragrant.',
+        },
+        {
+          detail: 'Add crab and onions, turn heat to medium-high, stir-fry.',
+        },
+        {
+          detail:
+            'Cover the wok with lid, adjust to low heat, allow the mixture to simmer for 3 min, until crab is fully cooked.',
+        },
+        {
+          detail:
+            'Uncover the wok, adjust heat to medium, pour in the egg sauce we made, stir-fry, until the eggs are set.',
+        },
+        {
+          detail:
+            'Stir in celery and stir-fry for a few seconds until cooked. Remove the wok from heat. Serve and enjoy!',
+        },
+      ],
+    },
+  },
 ];

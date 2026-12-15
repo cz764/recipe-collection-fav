@@ -10,6 +10,7 @@ export const CUISINES = [
   'modern',
   'fusion',
   'unknown',
+  'thai',
 ] as const;
 
 export const MEAL_TYPES = [

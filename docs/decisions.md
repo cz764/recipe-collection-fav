@@ -1,6 +1,6 @@
 # Project decisions
 
-Last updated: November 23, 2026. This document records durable decisions and current open work. Implementation status is separate from acceptance; accepted future work is not implemented automatically.
+Last updated: December 15, 2026. This document records durable decisions and current open work. Implementation status is separate from acceptance; accepted future work is not implemented automatically.
 
 ## URL filters and data flow
 
@@ -23,6 +23,8 @@ Last updated: November 23, 2026. This document records durable decisions and cur
 **Consequences:** Plain loaves use unknown cuisine; milk bread keeps Japanese cuisine. Cornbread biscuits are bakery/side dish, egg bites are entree, and dumplings are appetizer/entree. These editorial assignments can be reviewed independently. Type filters match any assigned type; separate query fields combine with AND. Existing breakfast/dessert navigation links now use `?meal=...`; old `?type=breakfast` links are not aliased. `?type=bakery` uses the new dish classification. Unknown cuisine is now valid; use `/?cuisine=invalid-cuisine` for empty-result checks (including in place of the older breakpoint skill example).
 
 **Boundary:** TypeScript constrains authored data; database rows are validated at runtime by `toRecipe` in `src/server/recipeRow.ts` before being treated as Recipe values, and the Postgres enums enforce the same vocabularies on write.
+
+**Vocabulary updates:** Add new cuisines to the shared constants and a new additive SQL migration, leaving applied migrations unchanged. The Thai addition is recorded in `supabase/migrations/20261215000000_add_thai_cuisine.sql`. Apply and commit the database migration before seeding recipes with the new value; PostgreSQL cannot use a newly added enum value until its transaction commits. See [Add a cuisine](../README.md#add-a-cuisine) for the workflow.
 
 ## Daily featured recipes
 
